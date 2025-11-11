@@ -1,0 +1,20 @@
+backend:
+  name: git-gateway
+  branch: main   # o 'master' si tu repo usa esa rama
+
+media_folder: "assets"   # dónde se guardan los archivos en el repo
+public_folder: "/assets" # cómo se referencian públicamente
+
+# Opcional pero recomendado: una mini colección para que el panel cargue
+collections:
+  - name: "ajustes"
+    label: "Ajustes (no tocar)"
+    files:
+      - file: "admin/content/info.json"
+        label: "Info del sitio"
+        name: "info"
+        fields:
+          - label: "Nota"
+            name: "nota"
+            widget: "string"
+            default: "Usa la pestaña Media para subir/ reemplazar imágenes en /assets."

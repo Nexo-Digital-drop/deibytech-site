@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DeibyTech S.R.L — Venta e instalación de CCTV, Alarmas y Control de Acceso</title>
+  <meta name="description" content="Venta e instalación profesional de CCTV, alarmas, control de acceso, videoporteros y redes en RD. Asesoría técnica, garantía y soporte local.">
+  <link rel="canonical" href="https://www.deibytechsecurity.do/">
+
+  <!-- Social -->
+  <meta property="og:title" content="DeibyTech S.R.L">
+  <meta property="og:description" content="Venta e instalación de equipos de seguridad electrónica en RD.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/logo-og-1200x630.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Icons -->
+  <link rel="icon" type="image/png" href="assets/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/logo-180.png" sizes="180x180">
+
+  <!-- Preload hero (nuevo banner) -->
+  <link rel="preload" as="image" href="assets/DEIBYTECH.png" imagesrcset="assets/DEIBYTECH.png 1600w" imagesizes="100vw">
+
+  <!-- Font Awesome (redes) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{
+      --primary:#0E3A7C; --primary-soft:#0B2F62; --accent:#F59E0B;
+      --paper:#EAF3FF;
+    }
+    html{ scroll-behavior:smooth }
+    body{ background:var(--paper) }
+    .btn-accent{ background:var(--accent); border-color:var(--accent); color:#111827; }
+    .btn-accent:focus { outline:2px solid #111827; outline-offset:2px; }
+    .card{ border-radius:1rem; border:1px solid rgb(229 231 235); background:#fff; box-shadow:0 10px 30px rgba(10,20,40,.08); }
+    .whats-float{ position:fixed; right:1rem; bottom:1rem; z-index:60; }
+
+    /* Redes sociales flotantes (desktop) */
+    .social-float{ position:fixed; left:1rem; bottom:6rem; z-index:60; }
+    .sf-btn{
+      width:44px; height:44px; display:grid; place-items:center; border-radius:9999px;
+      background:#fff; border:1px solid rgb(229 231 235); box-shadow:0 6px 16px rgba(10,20,40,.08);
+      transition:transform .15s ease;
+    }
+    .sf-btn:hover{ transform:translateY(-2px); }
+
+    /* FX opcionales */
+    @keyframes fadeInUp { from { opacity:0; transform: translateY(30px);} to {opacity:1; transform: translateY(0);} }
+    .animate-in { animation: fadeInUp .8s ease-out both; }
+    .animate-delay-1 { animation-delay: .15s; }
+    .animate-delay-2 { animation-delay: .30s; }
+    .animate-delay-3 { animation-delay: .45s; }
+
+    /* Luz animada sutil */
+    .hero-light{
+      position:absolute; inset:0;
+      background:
+        radial-gradient(600px 300px at 18% 28%, rgba(255,255,255,.06), transparent 60%),
+        radial-gradient(800px 380px at 82% 72%, rgba(255,255,255,.07), transparent 65%);
+      mix-blend-mode: screen;
+      pointer-events:none;
+    }
+
+    /* full-bleed */
+    .full-bleed{
+      width:100vw; position:relative; left:50%; right:50%;
+      margin-left:-50vw; margin-right:-50vw;
+    }
+
+    /* Ken Burns + Shine */
+    @media (prefers-reduced-motion: no-preference){
+      .kb-wrap{ overflow:hidden; position:relative; }
+      .kb-img{
+        transform-origin:center;
+        animation: kbZoom 18s ease-in-out infinite alternate;
+        will-change: transform;
+      }
+      @keyframes kbZoom{
+        0%   { transform: scale(1) translateY(0); }
+        100% { transform: scale(1.08) translateY(-1.5%); }
+      }
+    }
+    .shine{
+      position:absolute; inset:-20% -20% -20% -20%;
+      pointer-events:none; mix-blend-mode: screen;
+      background: linear-gradient(100deg, rgba(255,255,255,0) 40%,
+                                           rgba(255,255,255,.28) 50%,
+                                           rgba(255,255,255,0) 60%);
+      transform: translateX(-120%) rotate(8deg);
+      animation: sweep 6.5s ease-in-out infinite;
+      opacity:.25;
+    }
+    @keyframes sweep {
+      0% { transform: translateX(-120%) rotate(8deg); opacity:.15; }
+      45% { opacity:.30; }
+      100% { transform: translateX(120%) rotate(8deg); opacity:.15; }
+    }
+  </style>
+
+  <script>
+    /* Config editable (empresa) */
+    window.SITE = {
+      LOGO_URL: "assets/logo.png",
+      HERO_URL: "assets/DEIBYTECH.png",
+      OG_IMAGE: "assets/logo-og-1200x630.png",
+      CONTACT: {
+        phone: "+1 (809) 742-0010",
+        whatsapp: "18097420010",   // solo dígitos
+        email: "deibytech@gmail.com",
+        address: "República Dominicana, Bajos de Haina, Provincia San Cristóbal",
+        hours: "Lun–Sáb 9:00 am – 6:30 pm"
+      }
+    };
+  </script>
+</head>
+<body class="min-h-screen" data-page="index">
+  <a href="#contenido" class="sr-only focus:not-sr-only">Saltar al contenido</a>
+
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-40 border-b bg-white/90 backdrop-blur">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#inicio" class="flex items-center gap-3">
+        <img class="h-8 w-8" id="logo" alt="logo" src="assets/logo.png" width="32" height="32" />
+        <div>
+          <div class="font-bold leading-tight">DeibyTech S.R.L</div>
+          <div class="text-xs text-gray-500 -mt-0.5">Venta e instalación de seguridad electrónica</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-1">
+        <a class="text-sm font-medium px-3 py-2 rounded-xl hover:bg-gray-100" href="#inicio">Inicio</a>
+        <a class="text-sm font-medium px-3 py-2 rounded-xl hover:bg-gray-100" href="#servicios">Servicios</a>
+        <a class="text-sm font-medium px-3 py-2 rounded-xl hover:bg-gray-100" href="#trabajos">Trabajos</a>
+        <a class="text-sm font-medium px-3 py-2 rounded-xl hover:bg-gray-100" href="#nosotros">Nosotros</a>
+        <a class="text-sm font-medium px-3 py-2 rounded-xl hover:bg-gray-100" href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a href="#contacto" class="hidden md:inline-flex items-center justify-center rounded-2xl px-5 py-3 font-semibold shadow hover:shadow-md transition border btn-accent">Cotizar</a>
+
+        <button id="menu-btn" class="md:hidden inline-flex items-center px-3 py-2 rounded-xl border"
+                aria-expanded="false" aria-controls="mobile-nav">
+          <span class="sr-only">Abrir menú</span>
+          ☰
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" class="md:hidden hidden border-t bg-white">
+      <a class="block px-4 py-3" href="#inicio">Inicio</a>
+      <a class="block px-4 py-3" href="#servicios">Servicios</a>
+      <a class="block px-4 py-3" href="#trabajos">Trabajos</a>
+      <a class="block px-4 py-3" href="#nosotros">Nosotros</a>
+      <a class="block px-4 py-3" href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main id="contenido" class="pb-24">
+
+    <!-- HERO: banner limpio con Ken Burns + Shine -->
+    <section id="inicio" class="full-bleed relative bg-[var(--primary)]">
+      <div class="kb-wrap">
+        <img
+          src="assets/DEIBYTECH.png"
+          alt="DeibyTech S.R.L — Seguridad CCTV"
+          class="kb-img block w-full h-auto select-none"
+          loading="eager" fetchpriority="high"
+          style="max-height:min(92vh,1100px); object-fit:contain; object-position:center;"
+        >
+      </div>
+      <div class="shine" aria-hidden="true"></div>
+      <div aria-hidden="true" class="hero-light"></div>
+      <div aria-hidden="true" class="pointer-events-none absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-black/40 to-transparent"></div>
+      <div aria-hidden="true" class="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/50 to-transparent"></div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="py-16 sm:py-20" id="servicios">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="flex items-end justify-between mb-6">
+          <h2 class="text-2xl sm:text-3xl font-extrabold">Servicios</h2>
+          <span class="text-sm text-gray-600">Instalaciones residenciales y comerciales</span>
+        </div>
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="card p-6">
+            <h4 class="text-lg font-semibold">📹 CCTV (cámaras)</h4>
+            <p class="mt-1 text-gray-600">Venta e instalación de cámaras IP/analógicas, DVR/NVR y acceso móvil.</p>
+            <ul class="mt-3 list-disc pl-5 text-gray-700 space-y-1"><li>Diseño de cobertura y cableado</li><li>Visualización remota</li><li>Grabación y respaldo</li></ul>
+          </div>
+          <div class="card p-6">
+            <h4 class="text-lg font-semibold">🚨 Alarmas e intrusión</h4>
+            <p class="mt-1 text-gray-600">Sensores, sirenas, paneles; integración con app y notificaciones.</p>
+            <ul class="mt-3 list-disc pl-5 text-gray-700 space-y-1"><li>Zonas cableadas/inalámbricas</li><li>Automatización básica</li><li>Mantenimiento preventivo</li></ul>
+          </div>
+          <div class="card p-6">
+            <h4 class="text-lg font-semibold">🔐 Control de acceso</h4>
+            <p class="mt-1 text-gray-600">Biometría, tarjetas, cerraduras electrónicas y reportes de asistencia.</p>
+            <ul class="mt-3 list-disc pl-5 text-gray-700 space-y-1"><li>Lectores & controladoras</li><li>Software de gestión</li><li>Integración con CCTV</li></ul>
+          </div>
+          <div class="card p-6">
+            <h4 class="text-lg font-semibold">🌐 Redes & cableado</h4>
+            <p class="mt-1 text-gray-600">APs, switches, racks, canaletas y ordenamiento de cuartos técnicos.</p>
+            <ul class="mt-3 list-disc pl-5 text-gray-700 space-y-1"><li>Site survey y diseño</li><li>Pruebas & certificación</li><li>Documentación</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRABAJOS REALIZADOS -->
+    <section id="trabajos" class="py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="flex items-end justify-between mb-6">
+          <h2 class="text-2xl sm:text-3xl font-extrabold">Trabajos realizados</h2>
+          <p class="text-sm text-gray-600">Algunos de nuestros proyectos e instalaciones recientes</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-4" id="galeria-trabajos">
+          <button class="relative group overflow-hidden rounded-xl focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-900/40"
+                  data-full="assets/trabajo1.webp" aria-label="Ver imagen ampliada">
+            <img src="assets/trabajo1.webp" alt=""
+                 class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105" loading="lazy">
+          </button>
+
+          <button class="relative group overflow-hidden rounded-xl focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-900/40"
+                  data-full="assets/trabajo2.webp" aria-label="Ver imagen ampliada">
+            <img src="assets/trabajo2.webp" alt=""
+                 class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105" loading="lazy">
+          </button>
+
+          <button class="relative group overflow-hidden rounded-xl focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-900/40"
+                  data-full="assets/trabajo3.webp" aria-label="Ver imagen ampliada">
+            <img src="assets/trabajo3.webp" alt=""
+                 class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105" loading="lazy">
+          </button>
+
+          <button class="relative group overflow-hidden rounded-xl hidden sm:block focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-900/40"
+                  data-full="assets/trabajo4.webp" aria-label="Ver imagen ampliada">
+            <img src="assets/trabajo4.webp" alt=""
+                 class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105" loading="lazy">
+          </button>
+
+          <button class="relative group overflow-hidden rounded-xl hidden md:block focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-900/40"
+                  data-full="assets/trabajo5.webp" aria-label="Ver imagen ampliada">
+            <img src="assets/trabajo5.webp" alt=""
+                 class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105" loading="lazy">
+          </button>
+
+          <button class="relative group overflow-hidden rounded-xl hidden md:block focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-900/40"
+                  data-full="assets/trabajo6.webp" aria-label="Ver imagen ampliada">
+            <img src="assets/trabajo6.webp" alt=""
+                 class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105" loading="lazy">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section id="nosotros" class="py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 grid md:grid-cols-2 gap-8">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold">Nosotros</h2>
+          <p class="mt-3 text-gray-700">Somos un equipo especializado en seguridad electrónica con experiencia en residencias, comercios e industria. Ofrecemos asesoría, instalación certificada y soporte postventa.</p>
+          <ul class="mt-4 list-disc pl-5 text-gray-700 space-y-1">
+            <li>Más de 15 años de experiencia</li>
+            <li>Componentes y materiales de calidad</li>
+            <li>Garantía y mantenimiento programado</li>
+          </ul>
+        </div>
+        <div class="card p-6">
+          <h3 class="text-lg font-semibold">¿Por qué elegirnos?</h3>
+          <ul class="mt-3 space-y-2 text-gray-700">
+            <li>📍 Atención local</li>
+            <li>🛠 Buenas prácticas de instalación</li>
+            <li>💬 Respuesta &lt; 15 min en horario</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 grid md:grid-cols-2 gap-8">
+        <div class="card p-6">
+          <h2 class="text-xl font-bold">Escríbenos</h2>
+
+          <form id="lead-form" class="grid grid-cols-1 gap-4 mt-4" novalidate>
+            <input required placeholder="Nombre y apellido*" class="border rounded-xl px-3 py-2 w-full" name="nombre" />
+            <input required placeholder="Teléfono / WhatsApp*" class="border rounded-xl px-3 py-2 w-full" name="telefono" inputmode="tel" pattern="[0-9+() -]{7,}" />
+            <input type="email" placeholder="Email" class="border rounded-xl px-3 py-2 w-full" name="email" inputmode="email" />
+            <select class="border rounded-xl px-3 py-2 w-full" name="servicio">
+              <option>CCTV (cámaras de seguridad)</option>
+              <option>Alarmas e intrusión</option>
+              <option>Control de acceso & biometría</option>
+              <option>Videoporteros & intercom</option>
+              <option>Redes & cableado estructurado</option>
+              <option>Energía/UPS & gabinetes</option>
+              <option>Cerco Electrico</option>
+              <option>Motores para portones electricos</option>
+            </select>
+            <textarea rows="4" placeholder="Cuéntanos brevemente tu necesidad (opcional)" class="border rounded-xl px-3 py-2 w-full" name="mensaje"></textarea>
+
+            <div class="grid sm:grid-cols-2 gap-3">
+              <!-- Botón NEGRO: submit -->
+              <button id="wa-submit" type="submit"
+                class="rounded-2xl px-5 py-3 font-semibold border bg-gray-900 text-white hover:bg-black">
+                Solicitar por WhatsApp
+              </button>
+
+              <!-- Botón AMARILLO: enlace directo -->
+              <a id="wa-direct" class="rounded-2xl px-5 py-3 font-semibold border btn-accent grid place-items-center">WhatsApp</a>
+            </div>
+
+            <p class="text-xs text-gray-600">Al enviar aceptas ser contactado por DeibyTech S.R.L. No compartimos tus datos.</p>
+          </form>
+        </div>
+
+        <aside class="card p-6">
+          <h2 class="text-xl font-bold">Información</h2>
+          <ul class="space-y-2 text-gray-700 mt-2">
+            <li id="contact-phone"></li>
+            <li id="contact-email"></li>
+            <li id="contact-address"></li>
+            <li id="contact-hours"></li>
+          </ul>
+          <div class="mt-4">
+            <iframe
+              title="Ubicación de DeibyTech S.R.L"
+              class="w-full h-72 sm:h-64 rounded-xl border"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=18.4129333,-70.0325775&z=18&output=embed">
+            </iframe>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="mt-16 border-t bg-white">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 py-10 grid md:grid-cols-4 gap-8">
+      <div class="md:col-span-2">
+        <div class="flex items-center gap-3">
+          <img class="h-8 w-8" id="logo-foot" alt="logo" src="assets/logo.png" />
+          <span class="font-bold">DeibyTech S.R.L</span>
+        </div>
+        <p class="mt-3 text-sm text-gray-600 max-w-md">CCTV, alarmas, control de acceso, videoporteros y redes.</p>
+
+        <div class="flex items-center gap-4 mt-4">
+          <a href="https://www.facebook.com/deibytech" target="_blank" rel="noopener" aria-label="Facebook"
+             class="text-gray-500 hover:text-blue-600 transition">
+            <i class="fa-brands fa-facebook-f text-xl"></i><span class="sr-only">Facebook</span>
+          </a>
+          <a href="https://www.instagram.com/deibytech" target="_blank" rel="noopener" aria-label="Instagram"
+             class="text-gray-500 hover:text-pink-600 transition">
+            <i class="fa-brands fa-instagram text-xl"></i><span class="sr-only">Instagram</span>
+          </a>
+          <a href="https://www.tiktok.com/@deibytech" target="_blank" rel="noopener" aria-label="TikTok"
+             class="text-gray-500 hover:text-black transition">
+            <i class="fa-brands fa-tiktok text-xl"></i><span class="sr-only">TikTok</span>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h5 class="font-semibold mb-3">Contacto</h5>
+        <ul class="text-sm text-gray-700 space-y-1">
+          <li id="f-phone"></li>
+          <li id="f-email"></li>
+          <li id="f-address"></li>
+          <li id="f-hours"></li>
+        </ul>
+      </div>
+      <div>
+        <h5 class="font-semibold mb-3">Enlaces</h5>
+        <ul class="text-sm text-gray-700 space-y-1">
+          <li><a href="#inicio" class="hover:underline">Inicio</a></li>
+          <li><a href="#servicios" class="hover:underline">Servicios</a></li>
+          <li><a href="#trabajos" class="hover:underline">Trabajos</a></li>
+          <li><a href="#nosotros" class="hover:underline">Nosotros</a></li>
+          <li><a href="#contacto" class="hover:underline">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 mt-0 mb-8 text-xs text-gray-500">
+      © <span id="year"></span> DeibyTech S.R.L. Todos los derechos reservados.
+    </div>
+  </footer>
+
+  <!-- WhatsApp flotante -->
+  <a id="wa-float" class="whats-float rounded-full shadow-lg border px-5 py-3 font-semibold btn-accent" aria-label="Abrir WhatsApp">WhatsApp</a>
+
+  <!-- Redes sociales flotantes -->
+  <div class="social-float hidden md:flex flex-col gap-3" aria-label="Redes sociales">
+    <a href="https://www.facebook.com/deibytech" target="_blank" rel="noopener" class="sf-btn text-blue-600" aria-label="Facebook">
+      <i class="fa-brands fa-facebook-f"></i>
+    </a>
+    <a href="https://www.instagram.com/deibytech" target="_blank" rel="noopener" class="sf-btn text-pink-600" aria-label="Instagram">
+      <i class="fa-brands fa-instagram"></i>
+    </a>
+    <a href="https://www.tiktok.com/@deibytech" target="_blank" rel="noopener" class="sf-btn text-gray-900" aria-label="TikTok">
+      <i class="fa-brands fa-tiktok"></i>
+    </a>
+  </div>
+
+  <!-- Scripts -->
+  <script>
+    (function(){
+      var SITE = window.SITE || { LOGO_URL:'assets/logo.png', CONTACT:{} };
+      var CONTACT = SITE.CONTACT || {};
+      var $ = id => document.getElementById(id);
+
+      // Logos y año
+      var logo = $('logo'); if (logo) logo.src = SITE.LOGO_URL || 'assets/logo.png';
+      var logoFoot = $('logo-foot'); if (logoFoot) logoFoot.src = SITE.LOGO_URL || 'assets/logo.png';
+      var year = $('year'); if (year) year.textContent = new Date().getFullYear();
+
+      // Contacto visible + clicable
+      var phoneHTML = CONTACT.phone ? 'Tel: <a class="hover:underline" href="tel:'+ (CONTACT.whatsapp||'') +'">'+ CONTACT.phone +'</a>' : '';
+      var emailHTML = CONTACT.email ? 'Email: <a class="hover:underline" href="mailto:'+ CONTACT.email +'">'+ CONTACT.email +'</a>' : '';
+      var set = (id,html)=>{ var el=$(id); if(el) el.innerHTML = html; }
+      set('contact-phone', phoneHTML); set('contact-email', emailHTML);
+      set('contact-address', CONTACT.address||''); set('contact-hours', CONTACT.hours||'');
+      set('f-phone', phoneHTML); set('f-email', emailHTML);
+      set('f-address', CONTACT.address||''); set('f-hours', CONTACT.hours||'');
+
+      // Helpers WhatsApp
+      var waURL = function(txt){
+        var num = (CONTACT.whatsapp || '').toString().replace(/\D+/g,'');
+        return 'https://wa.me/' + num + '?text=' + encodeURIComponent(txt);
+      };
+
+      // Botón amarillo (link directo)
+      var waDirect = $('wa-direct');
+      if (waDirect) waDirect.href = waURL('Hola, quiero una cotización de instalación de seguridad electrónica.');
+
+      // Botón flotante
+      var waFloat = $('wa-float');
+      if (waFloat) waFloat.href = waURL('Hola, quiero una cotización de instalación de seguridad electrónica.');
+
+      // FORM: botón negro (submit a WhatsApp)
+      var form = $('lead-form');
+      if (form){
+        form.addEventListener('submit', function(e){
+          e.preventDefault();
+
+          var fd = new FormData(form);
+          var nombre   = (fd.get('nombre')   || '').trim();
+          var telefono = (fd.get('telefono') || '').trim();
+          var email    = (fd.get('email')    || '').trim();
+          var servicio = (fd.get('servicio') || '').trim();
+          var mensaje  = (fd.get('mensaje')  || '').trim();
+
+          if (!nombre || !telefono){
+            alert('Por favor completa Nombre y Teléfono / WhatsApp.');
+            return;
+          }
+
+          var text = [
+            'Hola, soy ' + nombre + '.',
+            'Me interesa: ' + servicio + '.',
+            'Tel: ' + telefono + (email ? ' | Email: ' + email : ''),
+            (mensaje ? 'Mensaje: ' + mensaje : '')
+          ].join('\n');
+
+          window.open(waURL(text), '_blank', 'noopener,noreferrer');
+        });
+      }
+
+      // Menú móvil
+      var b=document.getElementById('menu-btn'), n=document.getElementById('mobile-nav');
+      if(b && n){ b.addEventListener('click', function(){
+        var open = !n.classList.contains('hidden');
+        n.classList.toggle('hidden');
+        b.setAttribute('aria-expanded', String(!open));
+      }); }
+    })();
+  </script>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="fixed inset-0 z-[70] hidden bg-black/90 backdrop-blur-sm">
+    <button id="lb-close" class="absolute top-4 right-4 h-11 w-11 rounded-full bg-white/10 text-white text-2xl leading-none grid place-items-center
+                                hover:bg-white/20 focus:outline-none focus:ring-2 focus:ring-white/60" aria-label="Cerrar vista ampliada">
+      &times;
+    </button>
+    <button id="lb-prev" class="absolute left-4 top-1/2 -translate-y-1/2 h-11 w-11 rounded-full bg-white/10 text-white text-2xl grid place-items-center
+                                hover:bg-white/20 focus:outline-none focus:ring-2 focus:ring-white/60" aria-label="Anterior">‹</button>
+    <button id="lb-next" class="absolute right-4 top-1/2 -translate-y-1/2 h-11 w-11 rounded-full bg-white/10 text-white text-2xl grid place-items-center
+                                hover:bg-white/20 focus:outline-none focus:ring-2 focus:ring-white/60" aria-label="Siguiente">›</button>
+
+    <div class="h-full w-full flex items-center justify-center px-4">
+      <div id="lb-spin" class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 hidden">
+        <div class="h-12 w-12 rounded-full border-4 border-white/20 border-t-white animate-spin"></div>
+      </div>
+      <img id="lb-img" src="" alt="" class="max-h-[82vh] w-auto rounded-xl shadow-2xl opacity-0 transition-opacity duration-300" />
+    </div>
+    <div id="lb-caption" class="absolute inset-x-0 bottom-6 text-center text-white/80 text-sm px-6"></div>
+  </div>
+
+  <script>
+    (function(){
+      var grid = document.getElementById('galeria-trabajos');
+      if(!grid) return;
+
+      var items = Array.from(grid.querySelectorAll('button[data-full]'));
+      var box = document.getElementById('lightbox');
+      var img = document.getElementById('lb-img');
+      var cap = document.getElementById('lb-caption');
+      var spin = document.getElementById('lb-spin');
+      var btnClose = document.getElementById('lb-close');
+      var btnPrev = document.getElementById('lb-prev');
+      var btnNext = document.getElementById('lb-next');
+
+      var idx = 0, open = false, touchStartX = 0;
+
+      function setLoading(state){
+        if(state){ spin.classList.remove('hidden'); img.classList.add('opacity-0'); }
+        else{ spin.classList.add('hidden'); requestAnimationFrame(()=> img.classList.remove('opacity-0')); }
+      }
+
+      function show(i){
+        idx = (i + items.length) % items.length;
+        var el = items[idx];
+        var src = el.getAttribute('data-full') || '';
+        var alt = el.querySelector('img')?.getAttribute('alt') || '';
+        var caption = el.getAttribute('data-caption') || alt || '';
+
+        setLoading(true);
+        cap.textContent = caption;
+
+        var loader = new Image();
+        loader.onload = function(){
+          img.src = src;
+          img.alt = alt;
+          setLoading(false);
+        };
+        loader.onerror = function(){ setLoading(false); };
+        loader.src = src;
+      }
+
+      function openBox(i){
+        show(i);
+        box.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+        open = true;
+        btnClose.focus();
+      }
+
+      function closeBox(){
+        box.classList.add('hidden');
+        document.body.style.overflow = '';
+        open = false;
+      }
+
+      items.forEach(function(el, i){
+        el.addEventListener('click', function(){ openBox(i); });
+        el.addEventListener('keydown', function(e){ if(e.key==='Enter' || e.key===' '){ e.preventDefault(); openBox(i); } });
+      });
+
+      btnClose.addEventListener('click', closeBox);
+      btnPrev.addEventListener('click', function(){ show(idx-1); });
+      btnNext.addEventListener('click', function(){ show(idx+1); });
+
+      box.addEventListener('click', function(e){
+        if(e.target === box) closeBox();
+      });
+
+      window.addEventListener('keydown', function(e){
+        if(!open) return;
+        if(e.key === 'Escape') closeBox();
+        if(e.key === 'ArrowLeft') show(idx-1);
+        if(e.key === 'ArrowRight') show(idx+1);
+      }, {passive:true});
+
+      box.addEventListener('touchstart', function(e){ touchStartX = e.changedTouches[0].clientX; }, {passive:true});
+      box.addEventListener('touchend', function(e){
+        var dx = e.changedTouches[0].clientX - touchStartX;
+        if(Math.abs(dx) > 40){ if(dx > 0) show(idx-1); else show(idx+1); }
+      }, {passive:true});
+    })();
+  </script>
+
+</body>
+</html>
